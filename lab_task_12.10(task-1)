@@ -1,0 +1,33 @@
+#include<stdio.h>
+struct Students
+{
+    int id;
+    char name[20];
+    float course_marks[3];
+    };
+int main() {
+    struct Students student1;
+    float sum,average;
+    printf("Enter the student Id: ");
+    scanf("%d",&student1.id);
+    getchar();
+    printf("Enter the student name: ");
+    gets(student1.name);
+     for(int i=0; i<3; i++){
+        printf("Enter the course %d marks: ",i+1);
+        scanf("%f",&student1.course_marks[i]);
+
+         sum+=student1.course_marks[i];
+         average=sum/3;
+     }
+     printf("\n------Student Information:------\n\n");
+
+ printf("Student Id: %d\n",student1.id);
+ printf("Student name: %s\n",student1.name);
+ printf("Total marks: %f\n",sum);
+ printf("Total marks: %f\n",average);
+
+
+return 0;
+ }
+
